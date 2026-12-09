@@ -1,0 +1,58 @@
+{
+  "image_generation": {
+    "subject": {
+      "description": "young woman walking alone on a wet rural road during golden hour",
+      "pose": "mid-step walking pose with one hand gently touching her hair",
+      "expression": "soft relaxed smile, calm and reflective mood",
+      "gaze": "looking slightly downward in a candid moment"
+    },
+    "appearance": {
+      "hair": {
+        "color": "dark brown",
+        "style": "long straight hair flowing naturally"
+      },
+      "makeup": "natural minimal makeup",
+      "skin_tone": "fair natural tone"
+    },
+    "outfit": {
+      "top": "black leather jacket",
+      "inner": "light neutral shirt",
+      "bottom": "wide-leg gray jeans",
+      "footwear": "black and white sneakers",
+      "accessories": "small crossbody bag"
+    },
+    "environment": {
+      "setting": "quiet countryside road after rain",
+      "background_elements": [
+        "wet asphalt reflecting the sky",
+        "green grass fields",
+        "tall trees on the right",
+        "small houses in the distance",
+        "dramatic golden clouds",
+        "blue sky"
+      ],
+      "time_of_day": "golden hour sunset",
+      "weather": "clear sky after rainfall"
+    },
+    "lighting": {
+      "type": "natural sunset lighting",
+      "direction": "side warm sunlight",
+      "effect": "golden glow on subject with reflective highlights on wet road"
+    },
+    "camera": {
+      "angle": "full-body eye-level shot",
+      "framing": "vertical composition with wide sky",
+      "depth_of_field": "moderate depth, clear background scenery"
+    },
+    "aesthetic": {
+      "style": "cinematic lifestyle photography",
+      "vibe": "peaceful, aesthetic, moody golden hour",
+      "color_palette": "warm gold, deep blue, green tones"
+    },
+    "quality": {
+      "resolution": "high resolution",
+      "realism": "photorealistic",
+      "details": "sharp textures, realistic lighting, reflective wet surface"
+    }
+  }
+}

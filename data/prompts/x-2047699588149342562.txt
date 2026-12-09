@@ -1,0 +1,19 @@
+{
+"image_prompt": {
+"aspect_ratio": "3:4",
+"subject": {
+"reference": "Use the reference image for the subject’s identity, face, and hair — preserve exact facial features, proportions, and likeness."
+},
+"clothing_and_accessories": {
+"outfit": "Strapless leopard-print dress, black scalloped lace top trim, pulled up to reveal high thigh slit.",
+"accessories": {
+"jewelry": "Thin silver ring on left middle finger, silver ring on right index finger.",
+"nails": "Solid off-white/pale polish."
+}
+},
+"pose": "Reclining comfortably on a bed, angled body. Left hand gently touching chin/lower lip. Right hand resting on bare thigh, holding the dress fabric.",
+"background_details": {
+"setting": "Minimalist bedroom corner.",
+"objects": "Unmade bed with heavily wrinkled, draped white sheets. One light grey square pillow propped against the corner. Plain, flat off-white walls."
+},
+"lighting": "Soft, diffused, balanced indoor lighting creating smooth shadows and flattering skin tones."

@@ -1,0 +1,6 @@
+Draw a detailed {{pet shop}} scene and label every object with English words.
+
+Label format: 
+- First line: English word 
+- Second line: IPA pronunciation 
+- Third line: {Chinese} translation

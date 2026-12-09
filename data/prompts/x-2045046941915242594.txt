@@ -1,0 +1,60 @@
+{
+"image_metadata": {
+"composition": "Mirror selfie, medium-long shot",
+"aspect_ratio": "3:4",
+"lighting": "Soft, diffused natural daylight, bright and airy aesthetic",
+"color_palette": "Soft whites, cream, pastel pink, and neutral tones"
+},
+"subject": {
+"use_reference_image": true,
+"override": false,
+"pose": "Standing, slightly angled, one hand resting on a textured chair, the other holding a smartphone for the selfie"
+},
+"attire_and_accessories": {
+"outfit": {
+"type": "Long-sleeved one-piece bodysuit",
+"base_color": "Crisp white",
+"pattern": "Small, delicate pink floral/rosebud print",
+"neckline_details": "Square neckline featuring a thin lace trim and a tiny white satin bow in the center"
+},
+"accessories": [
+{
+"item": "Necklace",
+"detail": "Thin silver chain with a small silver heart-shaped pendant"
+},
+{
+"item": "Earrings",
+"detail": "Small silver hoop earrings"
+},
+{
+"item": "Phone",
+"detail": "White iPhone with a triple-lens camera system"
+}
+]
+},
+"environment": {
+"background_objects": [
+{
+"object": "Chair",
+"description": "White, textured bouclé or Sherpa fabric armchair"
+},
+{
+"object": "Window",
+"description": "Large window to the left with white frames"
+},
+{
+"object": "Curtains",
+"description": "Sheer, translucent white floor-to-ceiling curtains"
+}
+],
+"room_style": "Minimalist, modern interior, clean off-white walls, bright atmosphere"
+},
+"technical_details": {
+"focus": "Sharp focus on the subject and reflection",
+"texture": "High detail on fabric and environmental textures",
+"vibe": "Lifestyle photography, influencer aesthetic, clean minimal aesthetic"
+},
+"rendering_constraints": {
+"style": "Photorealistic, high-resolution",
+"accuracy": "Strict adherence to reference image for subject identity and proportions",
+"no_changes": "Do not alter pose, outfit, lighting, environment, or object placement"

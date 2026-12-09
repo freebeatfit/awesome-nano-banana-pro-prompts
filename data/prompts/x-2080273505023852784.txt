@@ -1,0 +1,36 @@
+{
+  "prompt": "Ultra-realistic tropical beach beauty editorial close-up portrait of a young woman with long naturally wavy copper-red hair flowing freely with soft beach texture and gentle wind movement. Warm ivory skin with visible pores, realistic skin texture, subtle freckles across the cheeks, nose, shoulders, and collarbones, authentic facial vellus hair, luminous sun-kissed complexion, soft coral blush, feathered brows, warm champagne eyeshadow, delicate brown fox-eye eyeliner, wispy lashes, glossy coral-pink lips with realistic lip texture, and expressive hazel-green eyes. A large vibrant red hibiscus flower is tucked behind her left ear, with one hand gently holding the flower while the other lightly touches her hair. Wearing a luxurious crimson red tie-dye halter bikini top with flowing matching chiffon scarf draped elegantly over the shoulder. Bright tropical beach setting with swaying coconut palm trees, pristine white sand, crystal-clear turquoise ocean, gentle waves, and vivid blue sky. Warm tropical midday sunlight creates natural highlights, realistic skin reflections, soft shadows, and sparkling catchlights in the eyes. Luxury island vacation aesthetic, Maldives-inspired paradise, high-end beauty campaign, Kodak Gold 200 color science, Portra-inspired skin tones, premium influencer photography, realistic skin rendering, DSLR-quality sharpness, high-frequency skin detail, RAW photo, ultra photorealistic, 8K.",
+  
+  "negative_prompt": "cartoon, anime, CGI, painting, beauty filter, plastic skin, wax skin, excessive skin smoothing, fake pores, blurry face, blurry eyes, low resolution, noise, grain, watermark, text, logo, distorted anatomy, extra limbs, extra fingers, malformed hands, unrealistic body proportions, duplicate flowers, oversaturated colors, clipped highlights, low-detail hair",
+  
+  "style": "photorealistic",
+  
+  "camera": {
+    "type": "Sony A7R V",
+    "lens": "85mm f/1.4 GM",
+    "aperture": "f/1.8",
+    "iso": 100,
+    "angle": "eye-level beauty portrait",
+    "depth_of_field": "very shallow"
+  },
+  
+  "lighting": {
+    "type": "natural tropical midday sunlight",
+    "direction": "soft frontal sunlight",
+    "mood": "bright, luxurious, tropical"
+  },
+  
+  "composition": {
+    "framing": "tight close-up beauty portrait",
+    "subject_position": "centered",
+    "background": "white sand beach, turquoise ocean, coconut palm trees, tropical paradise with creamy bokeh"
+  },
+  
+  "quality": {
+    "resolution": "8k",
+    "detail": "ultra high",
+    "sharpness": "DSLR-quality",
+    "skin_detail": "visible pores, realistic texture, natural freckles, subtle facial vellus hair",
+    "realism": "maximum"
+  }
+}

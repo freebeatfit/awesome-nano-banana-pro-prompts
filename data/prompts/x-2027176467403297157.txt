@@ -1,0 +1,23 @@
+{
+  "prompt_description": {
+    "type": "Candid flash photography",
+    "subject": "Mogul resembling Kylie Jenner browsing in an underground record store",
+    "celebrity_features": {
+      "hair": "Effortless messy updo with thick face-framing strands falling loose",
+      "expression": "Seductive, slightly annoyed over-the-shoulder glare directly at the lens",
+      "outfit": "Oversized, faded vintage rock t-shirt worn as a dress, paired with slouchy thigh-high black leather boots",
+      "makeup": "Flawless matte base, signature dark brown lip liner with clear gloss, sharp contour"
+    },
+    "environment": {
+      "location": "Narrow, cluttered aisle of a dusty vintage vinyl shop",
+      "setting": "Crouching low on a scuffed black-and-white checkerboard floor, one hand pulling a worn cardboard record sleeve from the bottom crate",
+      "lighting": "High-contrast HDR lighting. A mix of moody, warm overhead incandescent bulbs and a bright neon purple sign off-camera casting a dramatic, colorful rim light on the side of her face and leather boots",
+      "atmosphere": "Nostalgic, high-end grunge, hyper-detailed textures on the distressed cardboard sleeves and the glossy leather"
+    },
+    "framing": {
+      "aspect_ratio": "Vertical 9:16",
+      "angle": "High angle, looking steeply down the aisle at the crouching subject",
+      "focus": "Tack sharp on the subject's face and the record in her hand, with the foreground and background crates falling into a deep blur"
+    }
+  }
+}

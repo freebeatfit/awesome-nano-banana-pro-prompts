@@ -1,0 +1,33 @@
+{
+"image_description": {
+"subject": {
+"use_reference_image": true,
+"override": false,
+"pose_and_composition": {
+"posture": "sitting upright on a white upholstered bench, body slightly angled to the right, face turned directly toward the camera",
+"hand_placement": "right hand resting flat on the seat, left arm resting near a table",
+"camera_angle": "eye-level, medium shot",
+"aspect_ratio": "4:5 (portrait)"
+}
+},
+"attire": {
+"clothing": "lime green mini dress with a side cutout and ruffled trim, thin spaghetti straps, sheer mesh fabric texture, lettuce-edge ruffles along the neckline and hem",
+"jewelry": [
+"thin silver or white gold necklace with a small cross pendant",
+"delicate gold bangle bracelet on the left wrist"
+]
+},
+"environment": {
+"setting": "modern, minimalist indoor lounge or restaurant",
+"background_elements": [
+"white textured plaster wall",
+"built-in white fabric banquette seating",
+"small green potted plant (snake plant/Sansevieria) tucked behind the seating",
+"lower edge of a dark-framed picture or mirror hanging on the wall"
+],
+"foreground_elements": "corner of a dark wood table with a white textured or mosaic-tile top"
+},
+"lighting_and_atmosphere": {
+"lighting": "warm, soft ambient indoor lighting, slight glow behind the subject creating a halo effect on the wall",
+"vibe": "chic, elegant, and glamorous",
+"color_palette": "neutral creams and whites contrasted with vibrant lime green and warm skin tones"

@@ -1,0 +1,41 @@
+{
+"image_description": {
+"overall_vibe": "Hyper-realistic candid mobile phone photo with a high-end social media/influencer aesthetic and natural daylight",
+"subject": {
+"use_reference_image": true,
+"override": false,
+"pose": "Seated in the back passenger seat, legs crossed at the knees, left arm resting on the center armrest, right hand near the hair, leaning back slightly"
+},
+"clothing_and_accessories": {
+"dress": "Mini burgundy-red ruched bodycon dress with spaghetti strap halter neck and a rose-shaped fabric detail at the center of the bust",
+"neck_accessory": "Matching burgundy fabric choker with a 3D rose detail",
+"hosiery": "Sheer black/grey 20-denier pantyhose with a slight sheen",
+"footwear": "Black patent leather stiletto high heels with a pointed toe"
+},
+"environment_details": {
+"location": "Interior of a modern luxury car (Mercedes-Benz S-Class style)",
+"interior_features": [
+"Black leather upholstery with white contrast stitching",
+"Integrated headrest",
+"Fold-down center armrest",
+"Red ambient LED lighting on the door panel trim",
+"Open sunroof showing a clear sky"
+],
+"background_exterior": "Dense green hedge or manicured bushes visible through the side windows, brightly lit by afternoon sunlight"
+},
+"technical_specifications": {
+"camera_style": "Shot on iPhone 15 Pro Max, 24mm wide-angle lens",
+"lighting": "Natural bright daylight from the side and top (sunroof), soft interior shadows, high dynamic range",
+"aspect_ratio": "4:5",
+"image_quality": "Hyper-realistic, 8k resolution, detailed textures including leather grain and realistic surfaces",
+"color_palette": [
+"Burgundy red",
+"Deep black",
+"Vibrant green",
+"Neutral tones"
+]
+},
+"rendering_constraints": {
+"style": "Photorealistic mobile photography",
+"accuracy": "Strict adherence to reference image for subject identity and proportions",
+"no_changes": "Do not alter pose, outfit, environment, lighting, or object placement"

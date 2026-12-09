@@ -1,0 +1,28 @@
+{
+"prompt": "Ultra-realistic luxury tropical beach fashion editorial portrait of a young woman with long naturally wavy copper-red hair flowing freely in the ocean breeze, soft center part, natural volume, and subtle flyaway strands. Warm ivory skin with visible pores, realistic skin texture, natural freckles across the cheeks, nose, shoulders, arms, and collarbones, authentic facial vellus hair, luminous sun-kissed complexion, soft peach blush, feathered brows, warm bronze eyeshadow, delicate fox-eye eyeliner, wispy lashes, glossy nude-coral lips with realistic lip texture, and hazel-green eyes. Wearing an olive-green twist-front halter bikini top with a flattering gathered center knot, matching olive-green flowing beach sarong featuring a natural crochet mesh waist detail, and a large white tropical lily flower tucked behind one ear. Relaxed reclining pose on pristine white sand, supported on one forearm while the opposite hand rests gently on the sand near small seashells. Calm, confident expression looking directly into the camera. Tropical paradise featuring crystal-clear turquoise ocean, gentle waves, swaying coconut palm trees, lush island vegetation, bright blue sky, and untouched white sand beach. Warm tropical midday sunlight creates realistic highlights, natural skin reflections, soft shadows, sparkling water, and vibrant island colors. Captured with a Sony A7R V and an 85mm f/1.4 GM lens. Luxury resort campaign aesthetic, Maldives-inspired paradise, Kodak Gold 200 color science, Portra-inspired skin tones, realistic skin rendering, DSLR-quality sharpness, high-frequency skin detail, RAW photo, ultra photorealistic, 8K.",
+"negative_prompt": "cartoon, anime, CGI, painting, beauty filter, plastic skin, wax skin, excessive skin smoothing, fake pores, blurry face, blurry eyes, low resolution, noise, grain, watermark, text, logo, distorted anatomy, extra limbs, extra fingers, malformed hands, unrealistic body proportions, duplicate flowers, duplicate shells, oversaturated colors, clipped highlights, low-detail hair",
+"style": "photorealistic",
+"camera": {
+"type": "Sony A7R V",
+"lens": "85mm f/1.4 GM",
+"aperture": "f/2.0",
+"iso": 100,
+"angle": "low eye-level beach portrait",
+"depth_of_field": "shallow"
+},
+"lighting": {
+"type": "natural tropical midday sunlight",
+"direction": "soft front-side sunlight",
+"mood": "bright, luxurious, tropical"
+},
+"composition": {
+"framing": "vertical editorial portrait",
+"subject_position": "reclining on white sand",
+"background": "crystal-clear turquoise ocean, coconut palms, lush tropical island, blue sky, and pristine white beach with soft cinematic bokeh"
+},
+"quality": {
+"resolution": "8k",
+"detail": "ultra high",
+"sharpness": "DSLR-quality",
+"skin_detail": "visible pores, realistic texture, natural freckles, subtle facial vellus hair",
+"realism": "maximum"

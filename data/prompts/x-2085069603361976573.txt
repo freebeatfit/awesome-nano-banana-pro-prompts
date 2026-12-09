@@ -1,0 +1,27 @@
+{
+  "title": "Luxury Tropical Beach Editorial",
+  "prompt": "Ultra-realistic luxury tropical beach fashion editorial of an adult woman relaxing on pristine white sand under bright tropical sunlight. She has long champagne-blonde hair with soft beach waves, realistic flyaway strands, natural volume, and a large fresh white lily tucked behind her left ear. Her skin is porcelain-fair with warm golden undertones, realistic visible pores, subtle freckles across the cheeks, nose, shoulders, and arms, soft peach fuzz, hydrated glass-skin glow, natural skin translucency, and authentic sunlit highlights. She wears a luxurious crimson-red satin triangle bikini with a glossy silk finish, thin halter straps, matching low-rise bikini bottoms, and a white shell choker necklace paired with delicate gold drop earrings. She is seated naturally on soft white tropical sand with one leg bent toward the camera and the other extended comfortably, one hand resting behind her for support while the opposite arm rests casually on her bent knee. She looks directly into the camera with a calm, confident editorial expression and softly parted glossy lips. The beach features crystal-clear turquoise water, gentle ocean waves, lush palm trees, tropical vegetation, and a vivid blue sky with soft clouds. Bright midday sunlight creates realistic shadows, natural highlights, and premium commercial lighting.",
+  "style": {
+    "photorealistic": true,
+    "camera": "Sony A7R V",
+    "lens": "85mm portrait lens",
+    "aperture": "f/1.8",
+    "lighting": "Bright tropical midday sunlight with soft natural fill light, realistic HDR, subtle highlight bloom",
+    "color_grading": "Luxury Xiaohongshu (RED), Vogue resort editorial, warm tropical tones, creamy skin, balanced saturation, premium commercial color science",
+    "quality": "8K Ultra HD"
+  },
+  "makeup": {
+    "foundation": "Luxury satin full-coverage foundation preserving realistic pores and skin texture",
+    "concealer": "Bright lifting under-eye concealer",
+    "contour": "Soft cool contour on cheekbones, jawline, temples, nose bridge and collarbones",
+    "blush": "Highly pigmented coral-rose blush extending toward the temples and softly across the nose",
+    "highlighter": "Wet-look champagne pearl highlighter on cheekbones, brow bones, nose bridge, nose tip, cupid's bow, collarbones and shoulders",
+    "eyeshadow": "Warm taupe transition, cocoa outer corners, metallic champagne shimmer, pearl inner corner highlight",
+    "eyeliner": "Ultra-sharp fox-eye black winged eyeliner",
+    "lashes": "Long manga-inspired wispy upper lashes with individually defined lower lashes",
+    "eyebrows": "Feathered blonde brows with visible individual hairs",
+    "eyes": "Soft gray-blue contact lenses with realistic iris detail",
+    "lips": "Richly pigmented coral nude lipstick, softly overlined, glossy glass-lip finish with realistic wet reflections"
+  },
+  "negative_prompt": "low quality, blurry, plastic skin, wax skin, excessive smoothing, CGI, anime, cartoon, 3D render, bad anatomy, extra fingers, fused fingers, duplicate limbs, watermark, logo, text, mirror selfie, selfie, phone, camera, photographer reflection, distorted body, unrealistic proportions, oversaturated colors"
+}

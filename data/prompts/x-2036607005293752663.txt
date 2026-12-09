@@ -1,0 +1,86 @@
+{
+"file_id": "1774399350801.png",
+"composition": "Trio portrait, mirror selfie, medium-full shot",
+"lighting": "Studio bright white, even distribution, overhead gym lights",
+"subjects": [
+{
+"name": "Victoria Justice",
+"position": "Left side",
+"attire": {
+"style": "Deep V-neck sports bra, high-waist biker shorts",
+"color_hex": "#0047AB",
+"fabric": "Matte spandex/polyester blend"
+},
+"appearance": "Dark brown long wavy hair, dimpled smile"
+},
+{
+"name": "Sabrina Carpenter",
+"position": "Center",
+"attire": {
+"style": "Plunging neckline activewear top, matching mini shorts",
+"color_hex": "#B19CD9",
+"fabric": "Breathable athletic mesh look"
+},
+"appearance": "Blonde highlights, holding black iPhone"
+},
+{
+"name": "Selena Gomez",
+"position": "Right side",
+"attire": {
+"style": "Racerback sports bra, high-compression shorts",
+"color_hex": "#800020",
+"fabric": "Seamless performance knit"
+},
+"appearance": "Messy brunette curls, natural glow"
+}
+],
+"background_elements": ["Multi-gym rack", "Cable machine", "Bright ceiling panels", "Mirror reflection line"]
+},
+{
+"file_id": "1774399334474.png",
+"composition": "Tight group framing, eye-level selfie",
+"technical_style": "High-fidelity photorealistic render",
+"subjects": [
+{
+"name": "Billie Eilish",
+"position": "Forefront, Left",
+"attire_color": "Steel Blue",
+"details": "Black hair tied up in a messy bun, holding phone"
+},
+{
+"name": "Sabrina Carpenter",
+"position": "Center",
+"attire_color": "Soft Lavender",
+"details": "Blonde hair, slightly sweaty forehead for realism"
+},
+{
+"name": "Olivia Rodrigo",
+"position": "Right",
+"attire_color": "Burnt Orange",
+"details": "Side profile view, leaning in toward the group"
+}
+],
+"environment": {
+"type": "Professional weight room",
+"props": ["Dumbbell rack", "Weight benches", "Gym floor matting"]
+}
+},
+{
+"file_id": "1774399425141.png",
+"composition": "Duo portrait, vertical alignment",
+"visual_theme": "Post-workout aesthetic",
+"subjects": [
+{
+"name": "Sabrina Carpenter",
+"color_palette": "Vibrant Crimson / Red",
+"stance": "Open posture, arm resting on gym equipment"
+},
+{
+"name": "Selena Gomez",
+"color_palette": "Hot Pink / Bubblegum",
+"stance": "Slightly hunched forward, smiling directly at the screen"
+}
+],
+"camera_details": {
+"device": "iPhone 15 Pro (Simulated)",
+"focus": "Sharp focus on foreground subjects, soft bokeh on background gym gear"

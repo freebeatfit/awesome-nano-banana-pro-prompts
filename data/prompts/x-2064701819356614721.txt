@@ -1,0 +1,28 @@
+Nano Banana Pro. 🤍
+Try it now🤩
+{
+"prompt": "Ultra-realistic luxury fitness mirror selfie of a young blonde woman seated on a black workout bench inside a premium modern gym. Long wavy platinum-blonde hair, natural makeup, clear glowing skin, soft neutral expression, and athletic yet elegant appearance. Wearing a fitted ivory athletic romper with a sleek minimalist design. Holding a smartphone while taking a mirror selfie. High-end fitness center featuring mirrored walls, black flooring, cable machines, weight racks, dumbbells, and designer gym equipment. Contemporary architectural ceiling lights create clean geometric reflections throughout the space. Professional wellness campaign photography, luxury activewear advertisement, photorealistic skin texture, realistic reflections, premium fitness influencer aesthetic, ultra detailed, natural color grading, high-end commercial photography, sophisticated wellness lifestyle.",
+"negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, extra fingers, unrealistic body proportions, plastic skin, excessive retouching, cartoon, anime, CGI, painting, watermark, text, logo, motion blur, noisy image, cluttered gym, warped mirror reflections, duplicate equipment, overexposed highlights, harsh shadows",
+"style": "photorealistic",
+"camera": {
+"type": "smartphone camera",
+"lens": "26mm",
+"aperture": "f/1.8",
+"iso": 100,
+"angle": "mirror selfie perspective",
+"depth_of_field": "moderate"
+},
+"lighting": {
+"type": "modern gym ambient lighting",
+"direction": "soft overhead illumination",
+"mood": "luxury, clean, wellness-focused"
+},
+"composition": {
+"framing": "vertical full-body portrait",
+"subject_position": "centered on workout bench",
+"background": "premium gym with mirrors, cable machines, and dumbbell racks"
+},
+"quality": {
+"resolution": "8k",
+"detail": "ultra high",
+"realism": "maximum"

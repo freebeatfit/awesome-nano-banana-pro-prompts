@@ -1,0 +1,21 @@
+[
+{
+"image_index": 1,
+"file_name": "image-3.jpg",
+"character": "Jean Grey / Phoenix",
+"description": "Sadie Sink ne 'Phoenix' ka iconic suit pehna hai. Suit ka rang pinkish-magenta hai jismein seene par bade size ka white phoenix logo bana hai. Saath hi golden gloves, golden boots aur ek golden waist sash (belt) bhi hai.",
+"theme": "Phoenix Force"
+},
+{
+"image_index": 2,
+"file_name": "image-2.jpg",
+"character": "Jean Grey",
+"description": "Yeh ek modern tactical suit hai jo 90s ki animated series se prerit lagta hai. Suit ka rang neela (blue) aur peela (yellow) hai, jismein metallic shoulder pads aur ek metallic headpiece shamil hai. Belt par 'X' ka logo saaf dikhayi de raha hai.",
+"theme": "X-Men Uniform"
+},
+{
+"image_index": 3,
+"file_name": "image-1.jpg",
+"character": "Jean Grey / Dark Phoenix style",
+"description": "Ismein Sadie Sink ne poore laal (crimson red) rang ka metallic suit pehna hai. Iska design body armor jaisa hai jismein abdominal plating aur boots par peele rang ke 'X' straps bane hue hain. Sar par ek chota laal tiara/headband bhi hai.",
+"theme": "Red Tactical/Phoenix"

@@ -1,0 +1,24 @@
+{
+"prompt": "Ultra-realistic close-up lifestyle portrait of a young blonde woman relaxing on a neatly made bed in a bright modern bedroom. Her hair is styled in a casual messy bun with soft face-framing bangs. She wears a simple white t-shirt and lies comfortably on white bedding while holding a smartphone. Natural makeup, soft skin texture, expressive eyes, and a calm thoughtful expression. Warm daylight streams through large windows, illuminating the room with soft natural light. Minimalist interior design with light wood ceiling panels, indoor greenery, and clean contemporary decor. Cozy morning aesthetic, candid social media photography, shallow depth of field, highly detailed, photorealistic, authentic everyday lifestyle moment.",
+"negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, extra fingers, unrealistic proportions, plastic skin, excessive retouching, cartoon, anime, CGI, painting, watermark, text, logo, motion blur, noisy image, cluttered room, harsh shadows, overexposed highlights",
+"style": "photorealistic",
+"camera": {
+"lens": "50mm",
+"aperture": "f/1.8",
+"angle": "close-up selfie perspective",
+"depth_of_field": "shallow"
+},
+"lighting": {
+"type": "soft natural window light",
+"direction": "diffused daylight",
+"mood": "cozy, relaxed, intimate"
+},
+"composition": {
+"framing": "vertical portrait",
+"subject_position": "foreground on bed",
+"background": "minimalist bedroom with natural wood accents and indoor plants"
+},
+"quality": {
+"resolution": "8k",
+"detail": "ultra high",
+"realism": "maximum"

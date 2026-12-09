@@ -1,0 +1,25 @@
+{
+  "intent": "Photorealistic documentation of a specific chalkboard art piece featuring a single anime character, capturing the ephemeral nature of the medium within a classroom context.",
+  "frame": {
+    "aspect_ratio": "4:3",
+    "composition": "A centered medium shot focusing on the chalkboard mural. The composition includes the teacher's desk in the immediate foreground to provide scale.",
+    "style_mode": "documentary_realism, texture-focused, ambient naturalism"
+  },
+  "subject": {
+    "primary_subject": "A large-scale, intricate chalk drawing of Boa Hancock from 'One Piece' on a standard green classroom blackboard.",
+    "medium_texture": "The image preserves the dusty, matte quality of the chalk. Visible hatching and cross-hatching strokes create shading."
+  },
+  "environment": {
+    "location": "A standard Japanese school classroom.",
+    "foreground_elements": "A wooden teacher's desk with a yellow box of colored chalks, loose sticks of red, white, and blue pastel chalk, and a dust-covered black felt eraser."
+  },
+  "lighting": {
+    "type": "Diffuse ambient classroom lighting.",
+    "color_temperature": "Neutral white, approximately 5000K"
+  },
+  "camera": {
+    "lens": "35mm prime lens.",
+    "aperture": "f/5.6",
+    "iso": "400"
+  }
+}

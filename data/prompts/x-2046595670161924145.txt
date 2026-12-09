@@ -1,0 +1,82 @@
+-
+{
+"image_generation_prompt": {
+"goal": "Ultra-realistic smartphone mirror selfie of a female fashion store owner showcasing her outfit, indistinguishable from a real Instagram post.",
+"identity_consistency": {
+"priority": "critical",
+"reference": "Use uploaded image as absolute truth",
+"match": [
+"face (100% identical)",
+"body type & proportions",
+"skin tone & texture (pores, imperfections)",
+"hair (color, density, natural strands)"
+],
+"rules": [
+"No stylization or modification",
+"Same person, not a generic model"
+]
+},
+"outfit_accuracy": {
+"priority": "extreme",
+"reference_required": true,
+"match": [
+"fabric, folds, stitching, fit",
+"wrinkles, tension",
+"colors (exact)",
+"layering & proportions"
+],
+"behavior": "Natural wear with realistic gravity and body interaction",
+"rules": [
+"Do not redesign, simplify, or improve",
+"Exact recreation (virtual fitting)"
+]
+},
+"environment": {
+"type": "realistic boutique store",
+"elements": ["mirrors", "clothing racks", "decor"],
+"lighting": "soft, slightly warm retail lighting",
+"depth": "realistic spatial depth"
+},
+"scene": {
+"action": [
+"holding smartphone",
+"taking mirror selfie",
+"looking at phone screen"
+],
+"pose": "natural, relaxed, confident, slight hip shift",
+"energy": "fashion entrepreneur"
+},
+"camera": {
+"type": "smartphone",
+"aspect_ratio": "5:7 vertical",
+"framing": "mid to full body",
+"features": [
+"slight perspective distortion",
+"accurate mirror alignment"
+]
+},
+"lighting_realism": {
+"style": "natural store lighting, soft shadows, warm tone",
+"restrictions": ["no studio lighting", "no over-lighting"],
+"skin": "visible pores, micro-imperfections, subtle shine, no airbrushing"
+},
+"realism_details": {
+"clothing": "visible texture, natural folds & pressure",
+"mirror": "accurate reflections (phone, arms, depth)",
+"hands": "anatomically correct, natural grip",
+"imperfections": [
+"slight noise",
+"minor lighting inconsistencies",
+"depth falloff"
+]
+},
+"visual_style": {
+"aesthetic": "instagram fashion",
+"color": "natural grading, no HDR",
+"avoid": [
+"CGI look",
+"over-sharpening",
+"artificial smoothness"
+]
+},
+"final_expectation": "Feels like a real boutique owner casually posting a mirror selfie in her store."

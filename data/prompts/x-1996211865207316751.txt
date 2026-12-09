@@ -1,0 +1,8 @@
+[Subject]: A professional financial Sankey diagram visualizing the Income Statement of a major corporation, in the style of "App Economy Insights" and US corporate financial reports.[Visual Style]: High-fidelity vector infographic, clean minimalist aesthetic, flat design. The background is a clean, very light grey or off-white.[Color Strategy - CRITICAL]:
+Analyze the [Insert Brand Name Here] logo. Extract its primary brand color.
+Use this primary color as the dominant theme for the main revenue flows and profit blocks.
+Create a harmonious color palette based on this primary color.[Composition & Structure]:
+Flow: A horizontal flow from Left (Revenue Sources) to Right (Net Profit).
+Texture: The connecting paths (flows) must appear "silky smooth" with elegant Bezier curves, looking like liquid ribbons, not jagged lines.
+Iconography: On the left side (Revenue sources), include specific, minimalist flat vector icons representing the business segments.
+Branding: Place the official [Insert Brand Name Here] logo clearly at the top center.[Details]: High resolution, 4k, sharp typography (sans-serif), professional data visualization layout.
