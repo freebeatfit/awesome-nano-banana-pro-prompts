@@ -3238,5 +3238,41 @@
     "image_url": "https://pbs.twimg.com/media/HVJVDTVaMAAt4Wq.jpg?name=orig",
     "date_added": "2026-12-08",
     "likes": 9
+  },
+  {
+    "id": "x-1992171138730885618",
+    "title": "Age checker",
+    "category": "more",
+    "mode": "image-edit",
+    "model": "Nano Banana Pro",
+    "aspect_ratio": "4:5",
+    "width": 3277,
+    "height": 4096,
+    "language": "en",
+    "prompt": "Use the provided portrait photo <YOUR PHOTO> as the base. \nDo NOT change the person’s face, expression, age, skin tone or gender. Just overlay a clean, minimal infographic on top.\nCreate a high-resolution vertical “FACIAL AESTHETIC REPORT” poster, studio lighting, soft beige background, premium beauty clinic style.\nThe subject can be MALE or FEMALE – keep them exactly as in the original photo. \nAdd thin white lines and labels pointing to each area of the REAL face, with percentage scores based on global aesthetic ratios, symmetry and proportions (not changing the face):\n1. Eyes:\n   Label near the eyes with a line pointing to them:\n   “Eyes Beauty – 0–100%”\n   Example: “Eyes Beauty – 92%”\n2. Cheeks:\n   Label near the cheekbones:\n   “Cheeks Harmony – 0–100%”\n   Example: “Cheeks Harmony – 85%”\n3. Lips:\n   Label close to the mouth:\n   “Lips Shape – 0–100%”\n   Example: “Lips Shape – 88%”\n4. Eyebrows:\n   Label above or beside the brows:\n   “Eyebrows Design – 0–100%”\n   Example: “Eyebrows Design – 80%”\n5. Jaw & Chin:\n   Label near the jawline and chin:\n   “Jaw & Chin Definition – 0–100%”\n   Example: “Jaw & Chin Definition – 90%”\n6. Overall Facial Symmetry:\n   Label near the center of the face:\n   “Facial Symmetry – 0–100%”\n   Example: “Facial Symmetry – 89%”\nAt the bottom center of the poster, add a BIG, bold number inside a circle or rectangle:\n   “OVERALL SCORE: XX%”\nThis is the total facial aesthetic score from 1–100%.\nDesign style:\n– clean, medical-grade, aesthetic-clinic infographic\n– modern thin sans-serif typography\n– white text and lines, subtle drop shadows\n– no logos, no extra graphics, no text other than the labels and scores above.",
+    "creator": "Samann_ai",
+    "post_url": "https://x.com/Samann_ai/status/1992171138730885618",
+    "thumbnail": "https://pbs.twimg.com/media/G6WdE9OWYAASxko.jpg?name=orig",
+    "image_url": "https://pbs.twimg.com/media/G6WdE9OWYAASxko.jpg?name=orig",
+    "date_added": "2026-12-10",
+    "likes": 801
+  },
+  {
+    "id": "x-1996129537806213597",
+    "title": "Torn Paper Art Effect",
+    "category": "anime-illustration",
+    "mode": "text-to-image",
+    "model": "Nano Banana Pro",
+    "aspect_ratio": "2:3",
+    "width": 1696,
+    "height": 2528,
+    "language": "en",
+    "prompt": "task: \"edit-image: add widened torn-paper layered effect\"\n\nbase_image:\n  use_reference_image: true\n  preserve_everything:\n    - character identity\n    - facial features and expression\n    - hairstyle and anatomy\n    - outfit design and colors\n    - background, lighting, composition\n    - overall art style\n\nrules:\n  - Only modify the torn-paper interior areas.\n  - Do not change pose, anatomy, proportions, clothing details, shading, or scene elements.\n\neffects:\n  - effect: \"torn-paper-reveal\"\n    placement: \"across chest height\"\n    description:\n      - Add a wide, natural horizontal tear across the chest area.\n      - The torn interior uses the style defined in `interior_style`.\n\n  - effect: \"torn-paper-reveal\"\n    placement: \"lower abdomen height\"\n    description:\n      - Add a wide horizontal tear across the lower abdomen.\n      - The torn interior uses the style defined in `interior_style`.\n\ninterior_style:\n  mode: \"line-art\"\n\n  style_settings:\n    line-art:\n      palette: \"monochrome\"\n      line_quality: \"clean, crisp\"\n      paper: \"notebook paper with subtle ruled lines\"\n\n    sumi-e:\n      palette: \"black ink tones\"\n      brush_texture: \"soft bleeding edges\"\n      paper: \"plain textured paper\"\n\n    figure-render:\n      material: \"PVC-like\"\n      shading: \"semi-realistic highlights\"\n      paper: \"plain smooth surface\"\n\n    colored-pencil:\n      stroke_texture: \"visible pencil grain\"\n      palette: \"soft layered hues\"\n      paper: \"rough sketchbook paper\"\n\n    watercolor:\n      palette: \"soft transparent pigments\"\n      blending: \"smooth bleeding\"\n      edges: \"soft contours\"\n      paper: \"watercolor paper texture\"\n\n    pencil-drawing:\n      graphite_texture: \"visible pencil grain\"\n      shading: \"smooth gradients\"\n      line_quality: \"mixed sharp and soft\"\n      tone: \"gray-scale\"\n      paper: \"notebook paper with faint ruled lines\"",
+    "creator": "munou_ac",
+    "post_url": "https://x.com/munou_ac/status/1996129537806213597",
+    "thumbnail": "https://pbs.twimg.com/media/G7OpzpjbAAArAAS.jpg?name=orig",
+    "image_url": "https://pbs.twimg.com/media/G7OpzpjbAAArAAS.jpg?name=orig",
+    "date_added": "2026-12-10",
+    "likes": 1550
   }
 ]

@@ -4,9 +4,9 @@
 
 **[Use qualquer prompt grátis no Freebeat](https://freebeat.ai/nano-banana-pro?utm_source=github&utm_medium=awesome&utm_campaign=nano-banana-pro)**
 
-**180 prompts de 79 criadores**
+**182 prompts de 80 criadores**
 
-Nano Banana 2: 74 · Nano Banana Pro: 106 · Texto para imagem: 152 · Edição de foto: 28
+Nano Banana 2: 74 · Nano Banana Pro: 108 · Texto para imagem: 153 · Edição de foto: 29
 
 Prompts de **Nano Banana Pro** e **Nano Banana 2** para gerar e editar imagens, conferidos nas postagens dos criadores. Abra um prompt no Freebeat para carregar o texto. Para editar, adicione sua própria imagem de referência.
 
@@ -32,9 +32,9 @@ Prompts de **Nano Banana Pro** e **Nano Banana 2** para gerar e editar imagens, 
 - [Produtos, gastronomia e anúncios](#product-ads) (37)
 - [Pôsteres, infográficos e tipografia](#posters-infographics) (20)
 - [Edição e restauração de fotos](#photo-editing) (4)
-- [Anime, 3D e ilustração](#anime-illustration) (24)
+- [Anime, 3D e ilustração](#anime-illustration) (25)
 - [Cenas, arquitetura e interiores](#scenes-architecture) (17)
-- [Mais](#more) (6)
+- [Mais](#more) (7)
 - [Instale como skill](#install-as-a-skill)
 - [Adicione um prompt](#add-a-prompt)
 
@@ -4173,6 +4173,86 @@ Make a photo of a half peeled banana plushie, the plushie is also a sauropod
 
 </details>
 
+<a id="x-1996129537806213597"></a>
+### Torn Paper Art Effect
+
+<a href="https://freebeat.ai/nano-banana-pro?prompt_id=x-1996129537806213597&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=nano-banana-pro"><img src="previews/x-1996129537806213597.jpg" width="260" alt="Torn Paper Art Effect" title="Torn Paper Art Effect"></a>
+
+[@munou_ac](https://x.com/munou_ac/status/1996129537806213597) · Nano Banana Pro · Texto para imagem · **[Experimente no Freebeat →](https://freebeat.ai/nano-banana-pro?prompt_id=x-1996129537806213597&utm_source=github&utm_medium=awesome&utm_campaign=nano-banana-pro)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+task: "edit-image: add widened torn-paper layered effect"
+
+base_image:
+  use_reference_image: true
+  preserve_everything:
+    - character identity
+    - facial features and expression
+    - hairstyle and anatomy
+    - outfit design and colors
+    - background, lighting, composition
+    - overall art style
+
+rules:
+  - Only modify the torn-paper interior areas.
+  - Do not change pose, anatomy, proportions, clothing details, shading, or scene elements.
+
+effects:
+  - effect: "torn-paper-reveal"
+    placement: "across chest height"
+    description:
+      - Add a wide, natural horizontal tear across the chest area.
+      - The torn interior uses the style defined in `interior_style`.
+
+  - effect: "torn-paper-reveal"
+    placement: "lower abdomen height"
+    description:
+      - Add a wide horizontal tear across the lower abdomen.
+      - The torn interior uses the style defined in `interior_style`.
+
+interior_style:
+  mode: "line-art"
+
+  style_settings:
+    line-art:
+      palette: "monochrome"
+      line_quality: "clean, crisp"
+      paper: "notebook paper with subtle ruled lines"
+
+    sumi-e:
+      palette: "black ink tones"
+      brush_texture: "soft bleeding edges"
+      paper: "plain textured paper"
+
+    figure-render:
+      material: "PVC-like"
+      shading: "semi-realistic highlights"
+      paper: "plain smooth surface"
+
+    colored-pencil:
+      stroke_texture: "visible pencil grain"
+      palette: "soft layered hues"
+      paper: "rough sketchbook paper"
+
+    watercolor:
+      palette: "soft transparent pigments"
+      blending: "smooth bleeding"
+      edges: "soft contours"
+      paper: "watercolor paper texture"
+
+    pencil-drawing:
+      graphite_texture: "visible pencil grain"
+      shading: "smooth gradients"
+      line_quality: "mixed sharp and soft"
+      tone: "gray-scale"
+      paper: "notebook paper with faint ruled lines"
+```
+
+</details>
+
 <a id="x-1998355915456790916"></a>
 ### Novel Scene 3D Poster
 
@@ -5200,6 +5280,58 @@ Label format:
 - First line: English word 
 - Second line: IPA pronunciation 
 - Third line: {Chinese} translation
+```
+
+</details>
+
+<a id="x-1992171138730885618"></a>
+### Age checker
+
+<a href="https://freebeat.ai/nano-banana-pro?prompt_id=x-1992171138730885618&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=nano-banana-pro"><img src="previews/x-1992171138730885618.jpg" width="260" alt="Age checker" title="Age checker"></a>
+
+[@Samann_ai](https://x.com/Samann_ai/status/1992171138730885618) · Nano Banana Pro · Edição de foto · **[Experimente no Freebeat →](https://freebeat.ai/nano-banana-pro?prompt_id=x-1992171138730885618&utm_source=github&utm_medium=awesome&utm_campaign=nano-banana-pro)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use the provided portrait photo <YOUR PHOTO> as the base. 
+Do NOT change the person’s face, expression, age, skin tone or gender. Just overlay a clean, minimal infographic on top.
+Create a high-resolution vertical “FACIAL AESTHETIC REPORT” poster, studio lighting, soft beige background, premium beauty clinic style.
+The subject can be MALE or FEMALE – keep them exactly as in the original photo. 
+Add thin white lines and labels pointing to each area of the REAL face, with percentage scores based on global aesthetic ratios, symmetry and proportions (not changing the face):
+1. Eyes:
+   Label near the eyes with a line pointing to them:
+   “Eyes Beauty – 0–100%”
+   Example: “Eyes Beauty – 92%”
+2. Cheeks:
+   Label near the cheekbones:
+   “Cheeks Harmony – 0–100%”
+   Example: “Cheeks Harmony – 85%”
+3. Lips:
+   Label close to the mouth:
+   “Lips Shape – 0–100%”
+   Example: “Lips Shape – 88%”
+4. Eyebrows:
+   Label above or beside the brows:
+   “Eyebrows Design – 0–100%”
+   Example: “Eyebrows Design – 80%”
+5. Jaw & Chin:
+   Label near the jawline and chin:
+   “Jaw & Chin Definition – 0–100%”
+   Example: “Jaw & Chin Definition – 90%”
+6. Overall Facial Symmetry:
+   Label near the center of the face:
+   “Facial Symmetry – 0–100%”
+   Example: “Facial Symmetry – 89%”
+At the bottom center of the poster, add a BIG, bold number inside a circle or rectangle:
+   “OVERALL SCORE: XX%”
+This is the total facial aesthetic score from 1–100%.
+Design style:
+– clean, medical-grade, aesthetic-clinic infographic
+– modern thin sans-serif typography
+– white text and lines, subtle drop shadows
+– no logos, no extra graphics, no text other than the labels and scores above.
 ```
 
 </details>
