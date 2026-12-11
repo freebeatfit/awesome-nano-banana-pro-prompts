@@ -6005,5 +6005,15 @@
     "reply_texts": [],
     "prompt": "Create a funny photographic image of an elderly grandmother feeding bread to 3 large crocodiles in shallow water with a 1970's vintage film aesthetic",
     "likes": 11
+  },
+  "2130630939667787945": {
+    "status": "found",
+    "creator": "Tao100086",
+    "photos": [],
+    "language": "zh",
+    "text": "让Neon复刻了 @viktoroddy 刷屏的 Maison Crumb 可颂滚动网站，做了一版「山西油泼臊子面」。\n\n和 Google 刚开源的 nano-banana-parallax（2.5D 透明图层视差）不同，底层是两套逻辑：\n\n• nano-banana-parallax = 4K 静态透明分层，做的是「空间景深错位」，物体本身不变形 \n\n• 这套玩法 = Nano Banana 3 锁死机位出 6 张棚拍关键帧 → Gemini Omni 1.2 Flash 首尾帧生成 5 段连续变形视频 → ffmpeg 抽 476 帧 24fps WebP 绑 Canvas 随滚轮正反播放\n\n有点儿费额度，后台调用Gemini API 生成了201张图片，但是确实很不错的展示方式了。",
+    "reply_texts": [],
+    "prompt": "",
+    "likes": 618
   }
 }
